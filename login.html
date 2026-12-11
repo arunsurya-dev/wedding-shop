@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *
+    {   
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background-color: white;
+    }
+    .navbar {
+        background-color: black;
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(205, 29, 29); 
+        font-size: 22px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: blue;
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .nav-btn { 
+        width: 150px; 
+        margin-top: 0;
+    }
+    .login-container{
+        width: 450px;
+        padding: 50px 35px;
+        margin: auto;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border-radius: 20px;
+        background-color: rgb(174, 150, 197);
+        box-shadow: 0 0 15px rgba(162, 11, 24, 0.5);
+    }
+    .login-container h1{
+        text-align: center;
+        color: hsl(0, 78%, 51%);
+        font-size: 40px;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+    .login-container p{
+        text-align: center;
+        padding: 20px;
+        color: hsl(224, 74%, 34%);
+        font-size: 20px;
+    }
+    .input-group label{
+        font-size: 20px;
+        display: block;
+        margin-bottom: 10px;
+        
+    }
+    .input-group input{
+        width: 100%;
+        padding: 15px 20px;
+        border: 1px solid rgba(197, 13, 13, 0.5);
+        border-radius: 8px;
+        box-shadow: 0 0 15px rgba(162, 11, 24, 0.5);
+        outline: none;
+        background: rgba(209, 196, 196, 0.888);
+        color: white;
+        font-size: 13px;
+        transition: 0.3s;
+     }
+    .input-column input::placeholder{
+        color:white;
+    }
+    .input-column input:focus{
+        border-color: yellowgreen;
+        box-shadow: 0 0 10px lightblue;
+        transform: scale(1.05);
+    }
+    .option{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 20px;
+        margin-bottom: 25px;
+        margin-top: 25px;
+        gap: 25px;
+    }
+    .remember{
+        display:flex;
+        align-items: center;
+        gap:5px;
+    }
+    .option a{
+        text-decoration: none;
+        color:white;
+    }
+    .option a:hover{
+        text-decoration: underline;
+    }
+    button{
+        width:100%;
+        padding:15px;
+        border-radius: 10px;
+        border:none;
+        font-weight: bold;
+        font-size: 15px;
+        background:linear-gradient(90deg,rgb(151, 99, 8),rgb(216, 209, 202));
+        transition:0.3s;
+    }
+    button:hover{
+        background:linear-gradient(90deg,rgb(106, 14, 14),rgb(227, 15, 15));
+        transform:scale(1)
+    }
+    .register{
+        text-align: center;
+        margin-top: 30px;
+        font-size: 20px;
+    }
+    .register a:hover{
+        color: red;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .register a:hover{
+        text-decoration: underline;
+    }
+    footer{
+        background-color: grey;
+        padding: 40px 20px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 20px;
+        padding: 20px;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    h2{
+        color:  red;
+        font-size: 25px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">My Homepage</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="signup.html">Sign up</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <div class="login-container">
+        <h1>Welcome back!</h1>
+        <p>Please login to your Account</p>
+
+        <form action="#">
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <div class="option">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+
+            <a href="#">Forget password ?</a>
+            </div>
+
+            <button type="submit">login Now</button>
+        </form>
+
+        <div class="register">
+            Don't have an account ?
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </div>
+    </div>
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Company Information</h2>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">CEO</a></li>
+                    <li><a href="#">Start year</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <ul>
+                   <li>Email : Artlysoft@gamil.com</li>
+                   <li>Phone : +91 9095089793</li>
+                   <li>Address : Bangalore,India</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Social media links</h2>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

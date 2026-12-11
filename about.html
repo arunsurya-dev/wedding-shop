@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *
+    {
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background-color: white;
+    }
+    .navbar {
+        background-color: black;
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(205, 29, 29); 
+        font-size: 22px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: blue;
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .nav-btn { 
+        width: 150px; 
+        margin-top: 0;
+    }
+     .Info-section{
+        padding: 40px 30px;
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        display: block;
+    }
+    .Info-section h1{
+        font-size: 30px;
+        margin-bottom: 30px;
+        color: black;
+    }
+    .info-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
+        gap: 20px;
+    }
+    .info-card{
+        background-color: rgb(48, 165, 163);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 20px rgba(35 32 30);
+        transition: 0.5s;
+    }
+    .info-card h2{
+        margin-bottom: 30px;
+    }
+    .info-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 3px 15px red;
+    }
+    footer{
+        background-color: grey;
+        padding: 40px 20px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 20px;
+        padding: 20px;
+    }
+    .footer-column{
+        min-width: 150px;
+    }
+    h2{
+        color:  red;
+        font-size: 25px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">My Homepage</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="signup.html">Sign up</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+        <section class="Info-section">
+        <h1>Why choose Us</h1>
+        <div class="info-container">
+            <div class="info-card">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati dignissimos aut tenetur nobis nemo. Inventore architecto nesciunt doloremque! Id quibusdam, nemo beatae provident quas soluta cum laudantium quae optio harum.</p>
+            </div>
+
+            <div class="info-card">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati dignissimos aut tenetur nobis nemo. Inventore architecto nesciunt doloremque! Id quibusdam, nemo beatae provident quas soluta cum laudantium quae optio harum.</p>
+            </div>
+
+            <div class="info-card">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati dignissimos aut tenetur nobis nemo. Inventore architecto nesciunt doloremque! Id quibusdam, nemo beatae provident quas soluta cum laudantium quae optio harum.</p>
+            </div>
+        </div>
+    </section>
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Company Information</h2>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">CEO</a></li>
+                    <li><a href="#">Start year</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <ul>
+                   <li>Email : Artlysoft@gamil.com</li>
+                   <li>Phone : +91 9095089793</li>
+                   <li>Address : Bangalore,India</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Social media links</h2>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
